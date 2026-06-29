@@ -1,0 +1,2 @@
+# Winddy
+Winddy-Translation
